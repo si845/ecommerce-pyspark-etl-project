@@ -1,0 +1,6 @@
+delivery_id,order_id,delivery_status,delivery_date
+D101,O101,Delivered,2026-07-05
+D102,O102,Delivered,2026-07-06
+D103,O103,Shipped,2026-07-07
+D104,O104,Pending,2026-07-08
+D105,O105,Delivered,2026-07-09

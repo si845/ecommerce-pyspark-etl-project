@@ -1,0 +1,6 @@
+payment_id,payment_method,payment_status,amount
+PY103,Debit Card,Success,30000
+PY102,UPI,Success,5000
+PY101,Credit Card,Success,70000
+PY105,UPI,Success,1600
+PY104,Cash on Delivery,Pending,10500
